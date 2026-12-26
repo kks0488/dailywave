@@ -67,6 +67,16 @@ describe('useCommandStore', () => {
       expect(state.pipelines[0].steps).toHaveLength(2);
     });
 
+    it('unlocks Finish when Start is completed in a new default workflow', () => {
+      const { addPipeline, updateStepStatus } = useCommandStore.getState();
+      const id = addPipeline('Sample', '', 'blue', 'check');
+      const steps = () => useCommandStore.getState().pipelines[0].steps;
+      const first = steps()[0];
+      updateStepStatus(id, first.id, 'done');
+      expect(steps().map(step => step.status)).toEqual(['done', 'active']);
+      expect(first.status).toBe('active');
+    });
+
     it('should add a pipeline with custom steps', () => {
       const { addPipeline } = useCommandStore.getState();
 

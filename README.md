@@ -19,7 +19,7 @@
   <a href="https://github.com/kks0488/dailywave/actions/workflows/ci.yml"><img src="https://img.shields.io/github/actions/workflow/status/kks0488/dailywave/ci.yml?branch=main&style=flat-square&label=CI" alt="CI"></a>
   <img src="https://img.shields.io/github/languages/top/kks0488/dailywave?style=flat-square" alt="Top language">
   <img src="https://img.shields.io/github/last-commit/kks0488/dailywave?style=flat-square" alt="Last commit">
-  <a href="https://github.com/kks0488/dailywave/stargazers"><img src="https://img.shields.io/github/stars/kks0488/dailywave?style=flat-square" alt="Stars"></a>
+  <a href="https://github.com/kks0488/dailywave"><img src="https://img.shields.io/github/stars/kks0488/dailywave?style=flat-square" alt="Stars"></a>
 </p>
 
 <table>
@@ -77,8 +77,9 @@ npm run dev        # http://localhost:3005
 Full stack with Docker (frontend, FastAPI backend and a memU server):
 
 ```bash
+# Run from the repository root
 cp backend/.env.example backend/.env
-docker-compose up -d
+docker compose up -d
 # Web UI   http://localhost:3020
 # API docs http://localhost:8020/docs
 ```
@@ -98,7 +99,7 @@ docker-compose up -d
 ```mermaid
 flowchart LR
   D[Chaos Dump] --> IN[(Chaos Inbox)]
-  IN -->|optional Gemini| F["Flows F[Flows & routines] routines"]
+  IN -->|optional Gemini| F["Flows & routines"]
   F --> N{Next step engine}
   N --> U[One clear next step]
   U -->|done| N

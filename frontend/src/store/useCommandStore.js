@@ -175,7 +175,7 @@ export const useCommandStore = create(
               status: step.status || 'pending'
             }))
           : [
-              { id: crypto.randomUUID(), title: 'Start', status: 'pending' },
+              { id: crypto.randomUUID(), title: 'Start', status: 'active' },
               { id: crypto.randomUUID(), title: 'Finish', status: 'locked' }
             ];
 

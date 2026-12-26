@@ -19,7 +19,7 @@
   <a href="https://github.com/kks0488/dailywave/actions/workflows/ci.yml"><img src="https://img.shields.io/github/actions/workflow/status/kks0488/dailywave/ci.yml?branch=main&style=flat-square&label=CI" alt="CI"></a>
   <img src="https://img.shields.io/github/languages/top/kks0488/dailywave?style=flat-square" alt="Top language">
   <img src="https://img.shields.io/github/last-commit/kks0488/dailywave?style=flat-square" alt="Last commit">
-  <a href="https://github.com/kks0488/dailywave/stargazers"><img src="https://img.shields.io/github/stars/kks0488/dailywave?style=flat-square" alt="Stars"></a>
+  <a href="https://github.com/kks0488/dailywave"><img src="https://img.shields.io/github/stars/kks0488/dailywave?style=flat-square" alt="Stars"></a>
 </p>
 
 <table>
@@ -77,8 +77,9 @@ npm run dev        # http://localhost:3005
 Docker로 전체 실행(프런트엔드, FastAPI 백엔드, memU 서버):
 
 ```bash
+# 저장소 최상위 폴더에서 실행
 cp backend/.env.example backend/.env
-docker-compose up -d
+docker compose up -d
 # 웹 화면  http://localhost:3020
 # API 문서 http://localhost:8020/docs
 ```
