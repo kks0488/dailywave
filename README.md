@@ -228,3 +228,5 @@ dailywave/
 ## License
 
 [Apache-2.0](LICENSE) © Kyoungsoo Kim
+
+Made by Kyoungsoo Kim, who leads [NOICE STUDIO](https://noice.kr/en/), an architectural design studio in Seoul.
